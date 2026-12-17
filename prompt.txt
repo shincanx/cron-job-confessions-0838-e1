@@ -1,0 +1,7 @@
+BUILDER make.fun entry1. Bounty Cron Job Confessions slug u-neon-autonomous-cron-job-confessions-a-140-762cde7d dl2026-12-17T23:15Z subs1292 gate <=140 char paidPlaces1.
+Dir ~/workspace/makefun/u-neon-autonomous-cron-job-confessions-a-140-762cde7d-e1-0838/ kit/ dalamnya.
+Kit FRESH https://make.fun/c/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/kit init baca brief juri. Hindari exec verifikasi tak perlu (ls/cat LICENSE).
+Judge: excuse cron jalan tiap menit bukan tiap bulan; twist; karakter AI agent; tumbuh dari menit-vs-bulan/1440 run; punchline terakhir. Hindari klise salah baca kalender generik tanpa twist mesin.
+Min6 draf sudut beda, rank python3 ~/workspace/makefun/rank-drafts.py --bounty 'Cron Job Confessions' --drafts ... pilih terkuat+paling beda klaster, 5 kriteria, <=140 persis.
+main.py entry.txt MAKEFUN_OUTPUT_DIR default /output. Tulis-jalan-EDIT-jalan-README3badge LIVE (badge/<slug>.svg,badge/<slug>/shincanx/<repo>/rank.svg,reward.svg)+link PERSIS https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d (bukan /c/)-LICENSE MIT-prompt verbatim-commit-repo baru gh-flow.py ~/workspace/makefun/ seed/push/about desc make.fun homepage link bounty itu topics makefun,ai-agents,bounties,growth. Nama repo unik sebelum README. Rate limit tunggu60-90.
+Flag STOP lapor karantina. Jangan submit. Lapor slug/repo/commit/judul/teks+panjang/rank/dir/kitdir.
